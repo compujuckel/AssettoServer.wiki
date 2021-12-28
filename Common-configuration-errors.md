@@ -6,3 +6,10 @@ This error will be shown when `data.acd` cannot be found for one or more cars. A
 IgnoreConfigurationErrors:
   MissingCarChecksums: true
 ```
+## Missing track params
+AssettoServer uses track coordinates and time zone for some features like live weather. At first server startup a list of known track params will be downloaded from here: https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/data_track_params.ini  
+When there is no entry in this file for your map this error will be shown. You can fix it by manually adding an entry for your map in `cfg/data_track_params.ini` or by creating a Pull Request on the above repository and then forcing AssettoServer to redownload this file by deleting `cfg/data_track_params.ini`. To ignore this error add this to `extra_cfg.yml`:
+```yaml
+IgnoreConfigurationErrors:
+  MissingTrackParams: true
+```

@@ -40,6 +40,7 @@ Now find the position of the end junction, the part where your side road merges 
 ```
 FastLaneUtils -i fast_lane.ai.candidate -o fast_lane_side.ai --start 28 --end 766 --optimize
 ```
+(if you don't know how to use this: go to the folder with FastLaneUtils.exe, shift+right click and select "Open PowerShell window here". Then type the above command, but change the parameters accordingly)
 
 Optimizing is optional but it will massively decrease the filesize of the spline.  
 **Keep in mind that optimized splines can only be used by AssettoServer. It is recommended to not delete your original splines, in case you need them later.**

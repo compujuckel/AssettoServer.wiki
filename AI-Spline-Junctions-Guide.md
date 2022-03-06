@@ -9,6 +9,7 @@
 - Point-to-point splines should be recorded with the new AI spline recorder app.
 - When recording junction points / connections between AI splines, try to be as smooth as possible. Sudden direction changes will look bad.
 - Make sure that the AI splines intersect.
+- Try to keep spline overlapping minimal. Do not record the same lane multiple times. Obstacle detection between AI cars does not work between different splines, so AI cars might be driving through each other when a lane has multiple splines.
 
 ![](images/spline_recording.png)
 

@@ -5,6 +5,8 @@
 - AssettoServer 0.0.47-pre11 or later
 - FastLaneUtils (included in AssettoServer download)
 
+**New to Blender? [This guide](https://docs.google.com/presentation/d/1Qh0qBiuyNIxGNFkCEvPtKm4lhmXrD9HtXm1CPiH-UVA/edit?usp=sharing) by srinoob#8671 will be helpful!**
+
 # Recording splines
 - Point-to-point splines should be recorded with the new AI spline recorder app.
 - When recording junction points / connections between AI splines, try to be as smooth as possible. Sudden direction changes will look bad.
@@ -39,7 +41,7 @@ Now find the position of the end junction, the part where your side road merges 
 `766 -> 208214` looks smooth here. We will now use the start and end points to cut the spline using `FastLaneUtils`:
 
 ```
-FastLaneUtils -i fast_lane.ai.candidate -o fast_lane_side.ai --start 28 --end 766 --optimize
+.\FastLaneUtils -i fast_lane.ai.candidate -o fast_lane_side.ai --start 28 --end 766 --optimize
 ```
 (if you don't know how to use this: go to the folder with FastLaneUtils.exe, shift+right click and select "Open PowerShell window here". Then type the above command, but change the parameters accordingly)
 

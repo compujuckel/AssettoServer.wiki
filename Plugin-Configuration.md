@@ -1,0 +1,11 @@
+Documentation on plugin configuration can be found in their subfolders:
+* [AutoModerationPlugin](https://github.com/compujuckel/AssettoServer/tree/master/AutoModerationPlugin)
+* [DiscordAuditPlugin](https://github.com/compujuckel/AssettoServer/tree/master/DiscordAuditPlugin)
+* [GeoIPPlugin](https://github.com/compujuckel/AssettoServer/tree/master/GeoIPPlugin)
+* [LiveWeatherPlugin](https://github.com/compujuckel/AssettoServer/tree/master/LiveWeatherPlugin)
+* [RaceChallengePlugin](https://github.com/compujuckel/AssettoServer/tree/master/RaceChallengePlugin)
+* [ReportPlugin](https://github.com/compujuckel/AssettoServer/tree/master/ReportPlugin)
+* [SamplePlugin](https://github.com/compujuckel/AssettoServer/tree/master/SamplePlugin)
+* [TimeDilationPlugin](https://github.com/compujuckel/AssettoServer/tree/master/TimeDilationPlugin)
+* [VotingWeatherPlugin](https://github.com/compujuckel/AssettoServer/tree/master/VotingWeatherPlugin)
+* [WordFilterPlugin](https://github.com/compujuckel/AssettoServer/tree/master/WordFilterPlugin)

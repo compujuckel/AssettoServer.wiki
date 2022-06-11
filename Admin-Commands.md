@@ -52,6 +52,10 @@ The server does not need to be restarted for the command to take effect.
 | --------- | ------------------------------------------------------------- |
 | weatherId | The ID of the weather specified in the `server_cfg.ini`<br/>For example, if you want to use `WEATHER_0`, type `/setweather 0`       |
 
+### Get a list of CSP weather types
+
+`/cspweather`
+
 ### Setting a weather type
 
 `/setcspweather <weatherType> <transitionDuration>`
@@ -108,3 +112,11 @@ Not all values can be changed at runtime.
 #### Examples
 `/set Server.Name Start 123` - changes Server name to `Start 123`  
 `/set Extra.AiParams.MinAiSafetyDistanceMeters 100` - set minimum distance between AI cars to 100 meters
+
+### Whitelist a SteamID
+
+`/whitelist <guid>`
+
+| Parameter | Description                                                             |
+| --------- | ----------------------------------------------------------------------- |
+| guid      | The SteamID of the player                                               |

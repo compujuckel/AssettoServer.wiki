@@ -111,7 +111,7 @@ Not all values can be changed at runtime.
 
 #### Examples
 `/set Server.Name Start 123` - changes Server name to `Start 123`  
-`/set Extra.AiParams.MinAiSafetyDistanceMeters 100` - set minimum distance between AI cars to 100 meters
+`/set Extra.AiParams.MinAiSafetyDistanceMeters 100` - set minimum distance between AI cars to 100 meters  
 `/set Extra.AiParams.SplineHeightOffsetMeters 0.2` - set spline height offset to 0.2 meters
 
 ### Whitelist a SteamID

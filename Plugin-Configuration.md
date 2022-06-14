@@ -9,3 +9,4 @@ Documentation on plugin configuration can be found in their subfolders:
 * [TimeDilationPlugin](https://github.com/compujuckel/AssettoServer/tree/master/TimeDilationPlugin)
 * [VotingWeatherPlugin](https://github.com/compujuckel/AssettoServer/tree/master/VotingWeatherPlugin)
 * [WordFilterPlugin](https://github.com/compujuckel/AssettoServer/tree/master/WordFilterPlugin)
+* [RandomWeatherPlugin](https://github.com/compujuckel/AssettoServer/tree/master/RandomWeatherPlugin) (AssettoServer 0.0.50 or later)

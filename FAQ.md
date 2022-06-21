@@ -24,6 +24,12 @@ Check `Allow teleporting` for each car on your entry list:
 * In `data/surfaces.ini` of your track, change `SURFACE_0` to `CSPFACE_0`
 * In your `entry_list.ini` add `/ADAn` to the end of each skin, for example `SKIN=<skinname>/ADAn`
 
+|Option||
+|---|---|
+|`/ABAH`|Allow only Color Changing|
+|`/ACA3`|Allow only Teleporting|
+|`/ADAn`|Allow Both|
+
 ## Does anyone have the teleport locations for SRP?
 Either use the [official SRP teleports](https://discord.com/channels/890676433746268231/890676434245419031/937681626152980491) or make some yourself with Objects Inspector or [this app](https://gist.github.com/compujuckel/55f2b0ebb0593f62dca35d3b12075edc).  
 Create the folder `apps/python/Tpfinder` in your AC installation and put `Tpfinder.py` in there, enable the app in CM and then open it ingame.  

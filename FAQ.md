@@ -1,5 +1,8 @@
 ## How to enable Teleporting or Color Changing? (Or any other extra CSP Server Function)
-Read [this CSP wiki page](https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Misc-%E2%80%93-Server-extra-options#freeroam-features) carefully. Everything you want to add goes into `cfg/csp_extra_options.ini` on your server. If it doesnt exist yet, create the file yourself. 
+Read [this CSP wiki page](https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Misc-%E2%80%93-Server-extra-options#freeroam-features) carefully. Everything you want to add goes into `cfg/csp_extra_options.ini` on your server.  
+**If the file doesn't exist yet, create it yourself. For example:**  
+![](https://i.imgur.com/oxp4a21.png)    
+Place the file in the `cfg` folder of your server. If you're running your server via Content Manager, click the `Folder` button and place it there instead.   
 
 For teleporting, two other things have to be done:
 * Requiring a minimum CSP version

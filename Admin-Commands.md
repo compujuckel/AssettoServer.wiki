@@ -63,7 +63,7 @@ The server does not need to be restarted for the command to take effect.
 | Parameter | Description                                                   |
 | --------- | ------------------------------------------------------------- |
 | weatherType | WeatherFX type ([list of possible values](https://github.com/compujuckel/AssettoServer/wiki/WeatherFX-Types)) |
-| transitionDuration | How long the weather transition should take, only functional when `EnableWeatherFx` is set to `true` in `extra_cfg.yml` |
+| transitionDuration | How long the weather transition should take (seconds), only functional when `EnableWeatherFx` is set to `true` in `extra_cfg.yml` |
 
 ### Setting the maximum afk time
 

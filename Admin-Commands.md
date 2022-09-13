@@ -38,11 +38,11 @@ The server does not need to be restarted for the command to take effect.
 
 ### Setting the server time
 
-`/settime <secondOfDay>`
+`/settime <time>`
 
 | Parameter | Description                                                   |
 | --------- | ------------------------------------------------------------- |
-| secondOfDay | 0 - 86400, second of day that the time is to be set to      |
+| time      | Time (HH:mm), for example `/settime 13:45`                    |
 
 ### Setting a weather configuration
 
